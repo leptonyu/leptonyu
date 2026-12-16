@@ -19,6 +19,16 @@ I write about source-code deep dives, networking, and AI over at [icy.me](https:
 
 ## Stats
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=leptonyu&show_icons=true&hide_title=true&include_all_commits=true)](https://github.com/leptonyu)
+<a href="https://github.com/leptonyu">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=leptonyu&show_icons=true&hide_title=true&include_all_commits=true&theme=dark_github" />
+    <img src="https://github-stats-extended.vercel.app/api?username=leptonyu&show_icons=true&hide_title=true&include_all_commits=true&theme=light_github" alt="Daniel Yu's GitHub stats" />
+  </picture>
+</a>
 
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=leptonyu&layout=compact&hide_title=true)](https://github.com/leptonyu)
+<a href="https://github.com/leptonyu">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=leptonyu&layout=compact&hide_title=true&theme=dark_github" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=leptonyu&layout=compact&hide_title=true&theme=light_github" alt="Top languages" />
+  </picture>
+</a>
